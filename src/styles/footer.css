@@ -1,0 +1,25 @@
+/* Footer */
+.ft a {
+  color: #e4e5f0;
+  text-decoration: none;
+}
+.ft a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+.ft-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 14px;
+  flex: 1 1 170px;
+  min-width: 0;
+}
+.ft-col a {
+  padding: 6px 0;
+}
+.ft-h {
+  font-weight: 600;
+  color: #ffffff;
+  padding-bottom: 8px;
+}

@@ -1,0 +1,41 @@
+@import "../styles/tokens.css";
+@import "../styles/mdfu.css";
+@import "../styles/header.css";
+@import "../styles/footer.css";
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  background: var(--bg, #ffffff);
+  color: var(--text-primary, #1e1e1e);
+  font-family: "Inter", sans-serif;
+}
+a {
+  color: #151743;
+}
+a:hover {
+  color: #1e1e1e;
+}
+img {
+  max-width: 100%;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  background: #151743;
+  color: #ffffff;
+  padding: 12px 16px;
+}
+.skip-link:focus {
+  left: 8px;
+  color: #ffffff;
+}
+:focus-visible {
+  outline: 2px solid #151743;
+  outline-offset: 2px;
+}
